@@ -4,7 +4,9 @@
 
 **CSE (AI & ML) · RV College of Engineering · Bengaluru, India**
 
-I enjoy building software that brings machine learning, systems thinking and real-world problems together.
+**Curiosity + code + a little bit of chaos (the good kind!) ✨**
+
+I turn "what if?" into experiments, projects and things people can actually use.
 
 [![Projects](https://img.shields.io/badge/EXPLORE-PROJECTS-6e56cf?style=for-the-badge)](#featured-projects)
 [![Research](https://img.shields.io/badge/IEEE-RESEARCH-00629b?style=for-the-badge)](#research--achievements)
@@ -14,7 +16,9 @@ I enjoy building software that brings machine learning, systems thinking and rea
 
 ## About me
 
-I'm an undergraduate engineering student interested in applied AI, machine learning engineering, algorithms and reliable software systems. I like to work across the stack, from experiments and data pipelines to user-facing applications.
+Hi! I'm Sneha, an AI & ML engineering student who loves figuring out how things work and then making something with that knowledge. One day I'm exploring brain signals, the next I'm turning graph algorithms into a treasure hunt! 🧠🎮
+
+I'm happiest when a confusing idea finally clicks, a stubborn bug disappears, or a small prototype becomes something genuinely useful. I'm excited about applied AI, thoughtful software design and learning from the open-source community. There's always another idea to explore (and usually another repo to build).
 
 - **Research:** edge-optimized audio deepfake detection and model evaluation.
 - **Engineering:** full-stack campus applications, AI-assisted products and interactive algorithm visualizations.
@@ -137,7 +141,7 @@ A voxel adventure that teaches BFS and Dijkstra's algorithm. The C solver is com
 
 <div align="center">
 
-**Always learning. Building thoughtfully. Improving through feedback.**
+**The best part of building? There's always something new to learn. 🌱**
 
 [Browse all repositories →](https://github.com/snehav-Unique?tab=repositories)
 
